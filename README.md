@@ -1,1 +1,5 @@
-# ogrenme-gunlugu
+# Öğrenme Günlüğüm
+Bu günlüğe alttan aldığım mikroişlemciler dersi için tutmaya başladığım notları yazıyor olacağım .
+## Notlar
+| Tarih | Konu | Not dosyası |
+|---|---|---|
