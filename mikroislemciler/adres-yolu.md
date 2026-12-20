@@ -1,6 +1,5 @@
-| 18.12.2026| Adres Yolu | ogrenme-gunlugu/adresyolu.md |
-
 # Mikroişlemcilerde Adres Yolu ve Bellek Kapasitesi
+
 ## Nerede karşılaştım?
 Mikroişlemciler dersinde işlemcinin bellekle nasıl haberleştiğini ve 8086 gibi işlemcilerin en fazla ne kadar bellek kullanabildiğini çalışırken bu konuyla karşılaştım.
 
@@ -20,5 +19,6 @@ Formül: Maksimum Bellek Kapasitesi = 2^n Bayt (n = adres yolu bit sayısı)
 Örnek 3 (32-bit adres yolu):
 2^32 = 4.294.967.296 Bayt = 4 GB
 ```
+
 ## Kaynak
-https://www.youtube.com/watch?v=zllDEavuvjk&list=PLDUOF2Be-kzmv7Hw4lUn9pzqRrAW95uO0&index=2
+[Mikroişlemciler Ders Videosu - YouTube](https://www.youtube.com/watch?v=zllDEavuvjk&list=PLDUOF2Be-kzmv7Hw4lUn9pzqRrAW95uO0&index=2)
